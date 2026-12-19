@@ -1,10 +1,14 @@
 name: Build Lamma Android APK
-
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/android-apk.yml']
+    paths:
+      - '.github/workflows/android-apk.yml'
+      - 'index.html'
+      - 'android/**'
   workflow_dispatch:
+  
+
 
 permissions:
   contents: read
